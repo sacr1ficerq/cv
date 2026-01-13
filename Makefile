@@ -1,0 +1,2 @@
+make:
+	texliveonfly cv.tex
