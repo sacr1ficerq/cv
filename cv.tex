@@ -17,6 +17,7 @@
 % Поддержка русского и английского языков
 \usepackage[utf8]{inputenc}
 \usepackage[T2A]{fontenc}
+\usepackage{libertinus}
 \usepackage[english,russian]{babel} 
 
 \pagestyle{fancy}
@@ -26,7 +27,7 @@
 \renewcommand{\footrulewidth}{0pt}
 \usepackage[margin=0.3in]{geometry}
 % Adjust margins
-\setlength{\footskip}{0pt}
+\setlength{\footskip}{4.5pt}
 \addtolength{\oddsidemargin}{-0.0in}
 \addtolength{\evensidemargin}{-0.0in}
 \addtolength{\textwidth}{0in}
@@ -67,7 +68,6 @@ urlcolor=blue!70!black
 \definecolor{mygray}{gray}{0}
 \usepackage{fancybox}
 
-\usepackage{lmodern}
 \usepackage{tikz}
 
 % Style definition
@@ -79,31 +79,31 @@ urlcolor=blue!70!black
 
 \newcommand*{\mystrut}{\rule[-0.2\baselineskip]{0pt}{0.8\baselineskip}}
 \newcommand{\skill}[1]{\tframed[lightgray]{\mystrut#1}}
-
+\newcommand{\smallskill}[1]{{\footnotesize\tframed[lightgray]{\mystrut#1}}}
 
 \newcommand{\resumeSubheading}[4]{
-\vspace{-4pt}\item
-\begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
-\textbf{#1} & \textcolor{mygray}{#2} \\
-\textit{\small#3} & \textcolor{mygray}{\textit{\small #4}} \\
-\end{tabular*}\vspace{-6pt}
+    \vspace{-8pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & \textcolor{mygray}{#2} \\
+    \textit{\small#3} & \textcolor{mygray}{\textit{\small #4}} \\
+    \end{tabular*}\vspace{-4pt}
 }
 
 \newcommand{\resumeExpSubheading}[5]{
-\vspace{-1pt}\item
-\begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
-\textbf{#1}  & \textcolor{mygray}{#2} \\
-\textit{\small#3} & \textcolor{mygray}{\textit{\small #4}} \\
-{\scriptsize#5}
-\end{tabular*}\vspace{2pt}
+    \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+    \textbf{#1}  & \textcolor{mygray}{#2} \\
+    \textit{\small#3} & \textcolor{mygray}{\textit{\small #4}} \\
+    {\scriptsize#5}
+    \end{tabular*}\vspace{2pt}
 }
 
 \newcommand{\resumeProjSubheading}[4]{
-\vspace{-2pt}\item
-\begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
-\textbf{#1}  & \textcolor{mygray}{#2} \\
-\scriptsize {#3} & \textcolor{mygray}{\textit{\small #4}} \\
-\end{tabular*}\vspace{2pt}
+    \vspace{-4pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+    \textbf{#1}  & \textcolor{mygray}{#2} \\
+    \scriptsize {#3} & \textcolor{mygray}{\textit{\small #4}} \\
+    \end{tabular*}\vspace{2pt}
 }
 
 \newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-4pt}}
@@ -127,7 +127,7 @@ urlcolor=blue!70!black
     \textbf{\Large Дубинин Даниил} & Email : \href{mailto:cloexec1@gmail.com}{cloexec1@gmail.com}\\
     Github: \href{https://github.com/sacr1ficerq}{sacr1ficerq} & Mobile : +7\hspace{0.5ex}999\hspace{0.5ex}580\hspace{0.5ex}74\hspace{0.5ex}75 \\
 \end{tabular*}
-\vspace{8pt}
+\vspace{-2pt}
 
 %-----------EDUCATION-----------------
 \section{Образование}
@@ -135,23 +135,24 @@ urlcolor=blue!70!black
 \resumeSubHeadingListStart
 \resumeSubheading
 {ВШЭ ФКН, Прикладная Математика и Информатика}{Москва}
-{Специализация: Машинное обучение и приложения}{2022 - 2026}
-\vspace{-4pt}
+{Специализация: Машинное обучение и приложения}{сентябрь 2022 - июль 2026}
+\vspace{-6pt}
 \item{
-\textbf{Курсы}{: \href{https://github.com/sacr1ficerq/ML}{Машинное Обучение},
-\href{https://github.com/sacr1ficerq/ML/tree/master/MTS}{Машинное Обучение в Прикладных Задачах}, \newline
+\textbf{Курсы}{: 
 \href{https://github.com/sacr1ficerq/hse-rl}{Обучение с Подкреплением},
 \href{https://github.com/sacr1ficerq/hse-lsml}{Large Scale Machine Learning}, \newline
+\href{https://github.com/sacr1ficerq/ML}{Машинное Обучение},
+\href{https://github.com/sacr1ficerq/ML/tree/master/MTS}{Машинное Обучение в Прикладных Задачах}, \newline
 \href{https://github.com/sacr1ficerq/ysda-cuda}{Вычисления на GPU с помощью C++/CUDA (ШАД)}
-}
+}}
 \resumeSubHeadingListEnd
 
-\vspace{2pt}
+\vspace{-8pt}
 
 %-----------ПРОЕКТЫ-----------------
 \section{Проекты}
 \resumeSubHeadingListStart
-\vspace{6pt}
+\vspace{4pt}
 
 \resumeProjSubheading
 {\href{https://github.com/sacr1ficerq/bert-ner-distillation/}{Сжатие BERT для Named Entity Recognition}}{}
@@ -160,12 +161,12 @@ urlcolor=blue!70!black
     Реализация методов сжатия модели BERT для задачи NER, включая факторизацию эмбеддингов, parameter sharing и дистилляцию. Получилось сжать в >9 раз при сохранении качества на приемлемом уровне.
 }
 
-\resumeProjSubheading
-{\href{https://github.com/sacr1ficerq/de-en-lstm}{Система нейронного машинного перевода}}{} 
-{\skill{PyTorch} \skill{NLP}}{}
-\resumeDesc{
-    Seq-to-seq модель на основе LSTM с механизмом внимания для перевода с немецкого на английский.
-}
+%- \resumeProjSubheading
+%- {\href{https://github.com/sacr1ficerq/de-en-lstm}{Система нейронного машинного перевода}}{} 
+%- {\skill{PyTorch} \skill{NLP}}{}
+%- \resumeDesc{
+%-     Seq-to-seq модель на основе LSTM с механизмом внимания для перевода с немецкого на английский.
+%- }
 
 \resumeProjSubheading
 {\href{https://github.com/sacr1ficerq/ssl-cxr/}{SSL на рентгеновских снимках}}{}
@@ -175,25 +176,43 @@ urlcolor=blue!70!black
 }
 \resumeSubHeadingListEnd
 
-
-\vspace{2pt}
+\vspace{-8pt}
 %--------ОПЫТ РАБОТЫ------------
 \section{Опыт работы}
-\begin{itemize}[leftmargin=*,label={}]
-    \item \resumeSubheading
-    {Yandex VLM alignment team}{}{Стажер}{август 2025 - декабрь 2025 (4 месяца)}
-    \vspace{8pt}
+\vspace{6pt}
+\resumeSubHeadingListStart
+\resumeProjSubheading
+{\textbf{Clipteka}}{ML инженер}
+{\skill{PyTorch} \skill{FAISS} \skill{Video Retrieval}}{декабрь 2025 - настоящее время}
+\vspace{-8pt}
 
-    \resumeDesc{
-        Задачей стажировки было улучшить перформанс модели на open-source бенчмарках.
-    \begin{itemize}
-        \item Прокачал терабайты актуальных open-source датасетов, привел к нужному формату и провел множество экспериментов, для отбора качественных данных
-        \item Исследовал ошибки модели и проверял перформанс на разных задачах, выявлял причины провалов и правил проблемы с форматом в данных
-        \item Адаптировал подход к RL для алайнмента модели под академические задачи, взятый из одной из свежих статей 
-    \end{itemize}}
-\end{itemize}
+\resumeDesc{
+    Проект строится вокруг небольших видео библиотек для каждого пользователя. Моя роль - спроектировать и разработать для них систему семантического поиска и разбиения видео по категориям. Этот проект послужил основой для моей дипломной работы.
+\begin{itemize}
+    \item Построил retrieval бенчмарк поверх тщательно отобранных open-source датасетов.
+    \item Протестировал множество моделей из разных архитектур на собранном бенчмарке (VLM+Embedder, X-CLIP, CLIP, SigLIP) и интегрировал лучшую модель в production через ONNX runtime.
+    \item Реализовал и оптимизировал систему семантического поиска на базе FAISS.
+\end{itemize}}
 
-\vspace{2pt}
+\vspace{4pt}
+
+\resumeProjSubheading
+{\textbf{Yandex VLM alignment team}}{Стажер}
+{\skill{PyTorch} \skill{hugging-face} \skill{VLM} \skill{YT}}{август 2025 - декабрь 2025}
+\vspace{-4pt}
+\resumeDesc{
+    Задачей стажировки было улучшить перформанс модели на open-source бенчмарках.
+\begin{itemize}
+    \item Прокачал терабайты актуальных open-source датасетов, привел к нужному формату и провел множество
+    экспериментов, для отбора качественных данных.
+    \item Исследовал ошибки модели и проверял перформанс на разных задачах, выявлял причины провалов и
+    правил проблемы с форматом в данных.
+    \item Адаптировал подход к RL для алайнмента модели под академические задачи, взятый из одной из свежих статей.
+\end{itemize}}
+
+\resumeSubHeadingListEnd
+
+\vspace{-6pt}
 %--------НАВЫКИ------------
 \section{Навыки}
 \resumeSubHeadingListStart
@@ -203,22 +222,22 @@ urlcolor=blue!70!black
     }
     \vspace{-6pt}
     \item{
-        \textbf{Технологии}{: Linux, git, SQL, Docker, CUDA}
+        \textbf{Технологии}{: Linux, git, SQL, Docker, CUDA, Hadoop}
     }
     \vspace{-6pt}
     \item{
-        \textbf{Библиотеки}{: PyTorch, hugging-face, pandas}
+        \textbf{Библиотеки}{: PyTorch, hugging-face, pandas, PySpark}
     }
     \vspace{-6pt}
     \item{
-        \textbf{Языки}{: Английский (Upper-Intermediate), Русский}
+        \textbf{Языки}{: Английский, Русский}
     }
 \resumeSubHeadingListEnd
 
-\vspace{2pt}
+\vspace{-10pt}
 %--------ХОББИ------------
 \section{Хобби}
-\vspace{4pt}
+\vspace{0pt}
 \textbf{\href{https://lichess.org/@/Sacr1ficer}{Шахматы}}, 
 \textbf{Покер}, \textbf{Футбол}
 %-------------------------------------------
