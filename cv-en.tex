@@ -1,0 +1,250 @@
+\PassOptionsToPackage{usenames,dvipsnames}{xcolor}
+\documentclass[letterpaper,12pt]{article}
+
+\usepackage{makecell}
+\usepackage[link=off]{phonenumbers}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[pdftex]{hyperref}
+\usepackage{fancyhdr}
+
+% Russian and English language support
+\usepackage[utf8]{inputenc}
+\usepackage[T2A]{fontenc}
+\usepackage{libertinus}
+\usepackage[english,russian]{babel} 
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\usepackage[margin=0.3in]{geometry}
+% Adjust margins
+\setlength{\footskip}{4.5pt}
+\addtolength{\oddsidemargin}{-0.0in}
+\addtolength{\evensidemargin}{-0.0in}
+\addtolength{\textwidth}{0in}
+\addtolength{\topmargin}{00pt}
+\addtolength{\textheight}{0.0in}
+
+\urlstyle{same}
+
+\usepackage{xcolor}% http://ctan.org/pkg/xcolor
+\usepackage{hyperref}% http://ctan.org/pkg/hyperref
+\hypersetup{
+colorlinks=true,
+linkcolor=blue!50!red,
+linkbordercolor=red,
+urlcolor=blue!70!black
+}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+\vspace{-10pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-6pt}]
+
+%-------------------------
+% Custom commands
+\def \ifempty#1{\def\temp{#1} \ifx\temp\empty }
+
+\newcommand{\resumeItem}[2]{
+\item\small{
+\ifempty{#1}#2\else{#1}{: #2 \vspace{-4pt}}\fi
+}
+}
+
+\usepackage[dvipsnames]{xcolor}
+\definecolor{mygray}{gray}{0}
+\usepackage{fancybox}
+
+\usepackage{tikz}
+
+% Style definition
+\tikzset{rndblock/.style={rounded corners,rectangle,draw,outer sep=0pt}}
+
+% Command definition
+% 1 optional to customize the aspect, 2 mandatory: text to be framed
+\newcommand{\tframed}[2][]{\tikz[baseline=(h.base)]\node[rndblock,#1] (h) {\color{black}{#2}};}
+
+\newcommand*{\mystrut}{\rule[-0.2\baselineskip]{0pt}{0.8\baselineskip}}
+\newcommand{\skill}[1]{\tframed[lightgray]{\mystrut#1}}
+\newcommand{\smallskill}[1]{{\footnotesize\tframed[lightgray]{\mystrut#1}}}
+
+\newcommand{\resumeSubheading}[4]{
+    \vspace{-8pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & \textcolor{mygray}{#2} \\
+    \textit{\small#3} & \textcolor{mygray}{\textit{\small #4}} \\
+    \end{tabular*}\vspace{-4pt}
+}
+
+\newcommand{\resumeExpSubheading}[5]{
+    \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+    {#1}  & \textcolor{mygray}{#2} \\
+    \textit{\small#3} & \textcolor{mygray}{\textit{\small #4}} \\
+    {\scriptsize#5}
+    \end{tabular*}\vspace{2pt}
+}
+
+\newcommand{\resumeProjSubheading}[4]{
+    \vspace{-4pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+    {#1}  & \textcolor{mygray}{#2} \\
+    \scriptsize {#3} & \textcolor{mygray}{\textit{\small #4}} \\
+    \end{tabular*}\vspace{2pt}
+}
+
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-4pt}}
+
+\renewcommand{\labelitemii}{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*,label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.2in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-6pt}}
+
+\usepackage{changepage}
+\newcommand{\resumeDesc}[1]{\begin{adjustwidth}{4pt}{0pt}\vspace{-2pt}{\small{#1}}\end{adjustwidth}}
+
+%-------------------------------------------
+%%%%%%  CV STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{document}
+
+%----------HEADING-----------------
+\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+    \textbf{\Large Daniil Dubinin} & Email : \href{mailto:cloexec1@gmail.com}{cloexec1@gmail.com}\\
+    Github: \href{https://github.com/sacr1ficerq}{sacr1ficerq} & Mobile : +7\hspace{0.5ex}999\hspace{0.5ex}580\hspace{0.5ex}74\hspace{0.5ex}75 \\
+\end{tabular*}
+\vspace{4pt}
+
+%-----------EDUCATION-----------------
+\section{Education}
+\vspace{8pt}
+\resumeSubHeadingListStart
+\resumeSubheading
+{HSE FCS, Applied Mathematics and Computer Science}{Moscow}
+{Specialization: Machine Learning and Applications}{September 2022 - July 2026}
+\vspace{-2pt}
+\item{
+\textbf{Courses}{: 
+\href{https://github.com/sacr1ficerq/hse-rl}{Reinforcement Learning},
+\href{https://github.com/sacr1ficerq/hse-lsml}{Large Scale Machine Learning}, \newline
+\href{https://github.com/sacr1ficerq/ML}{Machine Learning},
+%- \href{https://github.com/sacr1ficerq/ML/tree/master/MTS}{Machine Learning in Applied Tasks}, \newline
+\href{https://github.com/sacr1ficerq/ysda-cuda}{GPU Computing with C++/CUDA (YSDA)}
+}}
+\resumeSubHeadingListEnd
+
+\vspace{-8pt}
+
+%-----------PROJECTS-----------------
+\section{Projects}
+\resumeSubHeadingListStart
+\vspace{4pt}
+
+\resumeProjSubheading
+{\href{https://github.com/sacr1ficerq/bert-ner-distillation/}{BERT Compression for Named Entity Recognition}}{}
+{\skill{PyTorch} \skill{hugging-face} \skill{NLP} \skill{Model Compression}}{}
+\resumeDesc{
+    Implemented BERT compression methods for NER, including embedding factorization, parameter sharing, and distillation. Achieved more than 9x compression while preserving acceptable quality.
+}
+
+%- \resumeProjSubheading
+%- {\href{https://github.com/sacr1ficerq/de-en-lstm}{Neural Machine Translation System}}{} 
+%- {\skill{PyTorch} \skill{NLP}}{}
+%- \resumeDesc{
+%-     LSTM-based seq2seq model with attention for German-to-English translation.
+%- }
+
+\resumeProjSubheading
+{\href{https://github.com/sacr1ficerq/ssl-cxr/}{SSL on Chest X-rays}}{}
+{\skill{PyTorch} \skill{SSL} \skill{CV}}{}
+\resumeDesc{
+    Studied SSL methods (SimCLR \& VICReg) to improve tumor classification quality on chest X-rays from MedMNIST+.
+}
+\resumeSubHeadingListEnd
+
+\vspace{-8pt}
+%--------WORK EXPERIENCE------------
+\section{Work Experience}
+\vspace{6pt}
+\resumeSubHeadingListStart
+\resumeExpSubheading
+{\textbf{Clipteka}}{}
+{ML Engineer}{December 2025 - Present}
+{\skill{PyTorch} \skill{FAISS} \skill{Video Retrieval}}
+\vspace{-2pt}
+
+\resumeDesc{
+    The project is built around small personal video libraries for each user.
+    My role is to design and build a semantic search system and video categorization pipeline for them.
+\vspace{-2pt}
+\begin{itemize}
+    \item Built a retrieval benchmark on top of carefully selected open-source datasets.
+    \item Evaluated many models from different architecture families on the benchmark (VLM+Embedder, X-CLIP, CLIP, SigLIP) and integrated the best model into production via ONNX Runtime.
+    \item Implemented and optimized a FAISS-based semantic search system.
+\end{itemize}
+\vspace{-4pt}
+    This project became the foundation of my thesis.
+}
+
+\vspace{4pt}
+
+\resumeExpSubheading
+{\textbf{Yandex VLM alignment team}}{}
+{Intern}{August 2025 - December 2025}
+{\skill{PyTorch} \skill{hugging-face} \skill{VLM} \skill{YT}}
+\vspace{-2pt}
+\resumeDesc{
+    The goal of the internship was to improve the model's performance on open-source benchmarks.
+\vspace{-2pt}
+\begin{itemize}
+    \item Processed terabytes of up-to-date open-source datasets, converted them to the required format, and ran many experiments to select high-quality data.
+    \item Investigated model failures and evaluated performance across different tasks, identified root causes of weak results, and fixed data formatting issues.
+    \item Adapted a recent paper's RL approach for model alignment to academic tasks.
+\end{itemize}}
+
+\resumeSubHeadingListEnd
+
+\vspace{-6pt}
+%--------SKILLS------------
+\section{Skills}
+\resumeSubHeadingListStart
+    \vspace{4pt}
+    \item{
+        \textbf{Programming Languages}{: Python, C++14/17/20, C}
+    }
+    \vspace{-6pt}
+    \item{
+        \textbf{Technologies}{: Linux, git, SQL, Docker, Hadoop, ONNX}
+    }
+    \vspace{-6pt}
+    \item{
+        \textbf{Frameworks}{: PyTorch, hugging-face, PySpark, Vowpal Wabbit, CUDA}
+    }
+    \vspace{-6pt}
+    \item{
+        \textbf{Languages}{: English (C1), Russian}
+    }
+\resumeSubHeadingListEnd
+
+\vspace{-10pt}
+%--------HOBBIES------------
+\section{Hobbies}
+\vspace{0pt}
+{\href{https://lichess.org/@/Sacr1ficer}{Chess}}, 
+{Poker}, {Football}
+%-------------------------------------------
+\end{document}
