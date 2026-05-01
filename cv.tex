@@ -60,7 +60,7 @@ urlcolor=blue!70!black
 
 \newcommand{\resumeItem}[2]{
 \item\small{
-\ifempty{#1}#2\else\textbf{#1}{: #2 \vspace{-4pt}}\fi
+\ifempty{#1}#2\else{#1}{: #2 \vspace{-4pt}}\fi
 }
 }
 
@@ -92,7 +92,7 @@ urlcolor=blue!70!black
 \newcommand{\resumeExpSubheading}[5]{
     \vspace{-2pt}\item
     \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
-    \textbf{#1}  & \textcolor{mygray}{#2} \\
+    {#1}  & \textcolor{mygray}{#2} \\
     \textit{\small#3} & \textcolor{mygray}{\textit{\small #4}} \\
     {\scriptsize#5}
     \end{tabular*}\vspace{2pt}
@@ -101,7 +101,7 @@ urlcolor=blue!70!black
 \newcommand{\resumeProjSubheading}[4]{
     \vspace{-4pt}\item
     \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
-    \textbf{#1}  & \textcolor{mygray}{#2} \\
+    {#1}  & \textcolor{mygray}{#2} \\
     \scriptsize {#3} & \textcolor{mygray}{\textit{\small #4}} \\
     \end{tabular*}\vspace{2pt}
 }
@@ -110,7 +110,7 @@ urlcolor=blue!70!black
 
 \renewcommand{\labelitemii}{$\circ$}
 
-\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*]}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*,label={}]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
 \newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.2in]}
 \newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-6pt}}
@@ -127,7 +127,7 @@ urlcolor=blue!70!black
     \textbf{\Large Дубинин Даниил} & Email : \href{mailto:cloexec1@gmail.com}{cloexec1@gmail.com}\\
     Github: \href{https://github.com/sacr1ficerq}{sacr1ficerq} & Mobile : +7\hspace{0.5ex}999\hspace{0.5ex}580\hspace{0.5ex}74\hspace{0.5ex}75 \\
 \end{tabular*}
-\vspace{-2pt}
+\vspace{4pt}
 
 %-----------EDUCATION-----------------
 \section{Образование}
@@ -136,13 +136,13 @@ urlcolor=blue!70!black
 \resumeSubheading
 {ВШЭ ФКН, Прикладная Математика и Информатика}{Москва}
 {Специализация: Машинное обучение и приложения}{сентябрь 2022 - июль 2026}
-\vspace{-6pt}
+\vspace{-2pt}
 \item{
 \textbf{Курсы}{: 
 \href{https://github.com/sacr1ficerq/hse-rl}{Обучение с Подкреплением},
 \href{https://github.com/sacr1ficerq/hse-lsml}{Large Scale Machine Learning}, \newline
 \href{https://github.com/sacr1ficerq/ML}{Машинное Обучение},
-\href{https://github.com/sacr1ficerq/ML/tree/master/MTS}{Машинное Обучение в Прикладных Задачах}, \newline
+%- \href{https://github.com/sacr1ficerq/ML/tree/master/MTS}{Машинное Обучение в Прикладных Задачах}, \newline
 \href{https://github.com/sacr1ficerq/ysda-cuda}{Вычисления на GPU с помощью C++/CUDA (ШАД)}
 }}
 \resumeSubHeadingListEnd
@@ -181,33 +181,41 @@ urlcolor=blue!70!black
 \section{Опыт работы}
 \vspace{6pt}
 \resumeSubHeadingListStart
-\resumeProjSubheading
-{\textbf{Clipteka}}{ML инженер}
-{\skill{PyTorch} \skill{FAISS} \skill{Video Retrieval}}{декабрь 2025 - настоящее время}
-\vspace{-8pt}
+\resumeExpSubheading
+{\textbf{Clipteka}}{}
+{ML инженер}{декабрь 2025 - настоящее время}
+{\skill{PyTorch} \skill{FAISS} \skill{Video Retrieval}}
+\vspace{-2pt}
 
 \resumeDesc{
-    Проект строится вокруг небольших видео библиотек для каждого пользователя. Моя роль - спроектировать и разработать для них систему семантического поиска и разбиения видео по категориям. Этот проект послужил основой для моей дипломной работы.
+    Проект строится вокруг небольших видео библиотек для каждого пользователя.
+    Моя роль -- спроектировать и разработать для них систему семантического поиска и разбиения видео по категориям.
+\vspace{-2pt}
 \begin{itemize}
     \item Построил retrieval бенчмарк поверх тщательно отобранных open-source датасетов.
     \item Протестировал множество моделей из разных архитектур на собранном бенчмарке (VLM+Embedder, X-CLIP, CLIP, SigLIP) и интегрировал лучшую модель в production через ONNX runtime.
     \item Реализовал и оптимизировал систему семантического поиска на базе FAISS.
-\end{itemize}}
+\end{itemize}
+\vspace{-4pt}
+    Этот проект послужил основой для моей дипломной работы.
+}
 
 \vspace{4pt}
 
-\resumeProjSubheading
-{\textbf{Yandex VLM alignment team}}{Стажер}
-{\skill{PyTorch} \skill{hugging-face} \skill{VLM} \skill{YT}}{август 2025 - декабрь 2025}
-\vspace{-4pt}
+\resumeExpSubheading
+{\textbf{Yandex VLM alignment team}}{}
+{Стажер}{август 2025 - декабрь 2025}
+{\skill{PyTorch} \skill{hugging-face} \skill{VLM} \skill{YT}}
+\vspace{-2pt}
 \resumeDesc{
     Задачей стажировки было улучшить перформанс модели на open-source бенчмарках.
+\vspace{-2pt}
 \begin{itemize}
     \item Прокачал терабайты актуальных open-source датасетов, привел к нужному формату и провел множество
     экспериментов, для отбора качественных данных.
     \item Исследовал ошибки модели и проверял перформанс на разных задачах, выявлял причины провалов и
     правил проблемы с форматом в данных.
-    \item Адаптировал подход к RL для алайнмента модели под академические задачи, взятый из одной из свежих статей.
+    \item Адаптировал из свежей статьи подход к RL для алайнмента модели под академические задачи.
 \end{itemize}}
 
 \resumeSubHeadingListEnd
@@ -218,19 +226,19 @@ urlcolor=blue!70!black
 \resumeSubHeadingListStart
     \vspace{4pt}
     \item{
-        \textbf{Языки программирования}{: Python, C++, C}
+        \textbf{Языки программирования}{: Python, C++14/17/20, C}
     }
     \vspace{-6pt}
     \item{
-        \textbf{Технологии}{: Linux, git, SQL, Docker, CUDA, Hadoop}
+        \textbf{Технологии}{: Linux, git, SQL, Docker, Hadoop, ONNX}
     }
     \vspace{-6pt}
     \item{
-        \textbf{Библиотеки}{: PyTorch, hugging-face, pandas, PySpark}
+        \textbf{Фреймворки}{: PyTorch, hugging-face, PySpark, Vowpal Wabbit, CUDA}
     }
     \vspace{-6pt}
     \item{
-        \textbf{Языки}{: Английский, Русский}
+        \textbf{Языки}{: Английский(C1), Русский}
     }
 \resumeSubHeadingListEnd
 
@@ -238,7 +246,7 @@ urlcolor=blue!70!black
 %--------ХОББИ------------
 \section{Хобби}
 \vspace{0pt}
-\textbf{\href{https://lichess.org/@/Sacr1ficer}{Шахматы}}, 
-\textbf{Покер}, \textbf{Футбол}
+{\href{https://lichess.org/@/Sacr1ficer}{Шахматы}}, 
+{Покер}, {Футбол}
 %-------------------------------------------
 \end{document}
